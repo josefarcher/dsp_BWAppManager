@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "bw_example_app",
+      "name": "BW Example App",
+      "vendor": "Bowers & Wilkins",
+      "description": "Installed app entry example.",
+      "type": "executable",
+      "launchTarget": "bin/BWExampleApp.exe",
+      "sourcePath": ".",
+      "args": [],
+      "workingDir": ".",
+      "iconPath": "assets/icon.png",
+      "enabled": true,
+      "isBeta": false,
+      "version": {
+        "display": "2.52",
+        "channel": "release"
+      },
+      "metadata": {
+        "beta": false
+      }
+    }
+  ]
+}

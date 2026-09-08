@@ -1,0 +1,12 @@
+# Generated build/package outputs
+dist/
+
+# Runtime discovery snapshot
+bw_apps_catalog.json
+
+# MATLAB transient files
+*.asv
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
